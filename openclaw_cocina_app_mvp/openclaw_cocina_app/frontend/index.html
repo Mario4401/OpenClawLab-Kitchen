@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>OpenClaw Cocina</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>OpenClaw Cocina</h1>
+    <p>Tablet de cocina · MVP local</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Lista de compra</h2>
+      <div class="row">
+        <input id="compraNombre" placeholder="Producto: leche, arroz...">
+        <input id="compraCantidad" type="number" step="0.1" value="1">
+        <input id="compraUnidad" placeholder="unidad, kg, l...">
+        <button onclick="addCompra()">Añadir</button>
+      </div>
+      <ul id="listaCompra"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Despensa / productos</h2>
+      <div class="row">
+        <input id="prodNombre" placeholder="Producto">
+        <input id="prodCategoria" placeholder="Categoría">
+        <input id="prodStock" type="number" step="0.1" placeholder="Stock">
+        <button onclick="addProducto()">Guardar</button>
+      </div>
+      <ul id="productos"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Recetas</h2>
+      <div class="row">
+        <input id="recetaNombre" placeholder="Nombre receta">
+        <input id="recetaNotas" placeholder="Notas rápidas">
+        <button onclick="addReceta()">Guardar</button>
+      </div>
+      <ul id="recetas"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Cupones</h2>
+      <div class="row">
+        <input id="cuponSuper" placeholder="Supermercado">
+        <input id="cuponDesc" placeholder="Descripción">
+        <input id="cuponFecha" placeholder="Caduca YYYY-MM-DD">
+        <button onclick="addCupon()">Guardar</button>
+      </div>
+      <ul id="cupones"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Tickets</h2>
+      <div class="row">
+        <input id="ticketSuper" placeholder="Supermercado">
+        <input id="ticketTotal" type="number" step="0.01" placeholder="Total">
+        <input id="ticketFecha" placeholder="Fecha YYYY-MM-DD">
+        <button onclick="addTicket()">Guardar</button>
+      </div>
+      <ul id="tickets"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
